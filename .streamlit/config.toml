@@ -1,0 +1,13 @@
+[theme]
+base = "dark"
+primaryColor = "#FFFFFF"
+backgroundColor = "#000000"
+secondaryBackgroundColor = "#061420"
+textColor = "#F2F6FA"
+font = "sans serif"
+
+[global]
+disableWidgetStateDuplicationWarning = true
+
+[client]
+toolbarMode = "minimal"
